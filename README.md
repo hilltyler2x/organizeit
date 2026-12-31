@@ -40,6 +40,8 @@ isn't sure about go to the person's To review queue. Setting `CLASSIFY_ESCALATE_
 `claude-opus-5-5`; default `none`) adds a second pass that re-asks photos it is less than
 `CLASSIFY_ESCALATE_BELOW` sure about (default 0.75) or can't place. Opus costs about 40x more
 per photo than Haiku, so leave it off unless accuracy matters more than the bill.
+Photos go up at full quality (see `src/lib/quality.ts`), so on Haiku a photo costs about
+$0.0006 to sort, or roughly $6 per 10,000 photos.
 
 ### Subscriptions
 

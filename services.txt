@@ -1,0 +1,39 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{55b4f7 u0 com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=com.organizeit.app
+    processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/data/app/~~-npAsRv5saHvsnnzjah2ag==/com.google.android.webview-19H9H1V4o19n70pAezR63A==/WebViewGoogle.apk
+    dataDir=/data/user/0/com.google.android.webview
+    app=ProcessRecord{83f13e8 5876:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    isolationHostProc=ProcessRecord{83f13e8 5876:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=false
+    recentCallingPackage=com.organizeit.app
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.organizeit.app; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0 (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:true]
+    createTime=-44s869ms startingBgTimeout=--
+    lastActivity=-44s247ms restartTime=-44s653ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{62d8c4f CREATE}:
+      intent={cmp=com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@63effdc
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{af028e5 ProcessRecord{d45d369 5787:com.organizeit.app/u0a192}}
+        Per-process Connections:
+          ConnectionRecord{84d0a6 u0 CR WPRI com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@85c5a01 flags=0x80000021}
+          ConnectionRecord{897a528 u0 CR IMP com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@ecf874b flags=0x80000041}
+    All Connections:
+      ConnectionRecord{84d0a6 u0 CR WPRI com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@85c5a01 flags=0x80000021}
+      ConnectionRecord{897a528 u0 CR IMP com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@ecf874b flags=0x80000041}
+
+  Connection bindings to services:
+  * ConnectionRecord{84d0a6 u0 CR WPRI com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@85c5a01 flags=0x80000021}
+    binding=AppBindRecord{af028e5 com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:com.organizeit.app}
+    conn=android.os.BinderProxy@85c5a01 flags=0x80000021
+  * ConnectionRecord{897a528 u0 CR IMP com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:@ecf874b flags=0x80000041}
+    binding=AppBindRecord{af028e5 com.organizeit.app/org.chromium.content.app.SandboxedProcessService0:0:com.organizeit.app}
+    conn=android.os.BinderProxy@ecf874b flags=0x80000041

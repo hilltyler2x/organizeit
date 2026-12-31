@@ -66,6 +66,7 @@ jobs:
         with:
           name: android-demo-video
           path: ${{ runner.temp }}/demo
+          retention-days: 7
       # Also keep the recording on the android-demo branch, with a few still frames to check it by.
       - name: Save to android-demo branch
         run: |

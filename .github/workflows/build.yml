@@ -50,6 +50,7 @@ jobs:
         with:
           name: OrganizeIt-android-test
           path: OrganizeIt-test.apk
+          retention-days: 3
       # A stable download link for installing on a phone:
       # https://github.com/<owner>/<repo>/releases/download/test-build/OrganizeIt-test.apk
       - name: Publish test build
@@ -128,6 +129,7 @@ jobs:
         with:
           name: OrganizeIt-play-bundle
           path: OrganizeIt-play-${{ github.run_number }}.aab
+          retention-days: 7
       # Turned on by the PLAY_UPLOAD repository variable ("true") once the app exists in Play
       # Console and its first bundle was uploaded by hand; until then the upload would fail.
       - name: Upload to Google Play (internal testing)
@@ -171,6 +173,7 @@ jobs:
         with:
           name: OrganizeIt-ios-test
           path: OrganizeIt-test.ipa
+          retention-days: 3
       - name: Publish test build
         id: publish
         if: github.ref == 'refs/heads/main'
